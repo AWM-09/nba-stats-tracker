@@ -1,16 +1,26 @@
 # NBA Stats Tracker
 
-An independent NBA scoreboard and team directory built to match the AlexMyrusTalksSports NFL tracker layout.
+A multi-page NBA analytics and learning site that follows the layout and tool structure of the AlexMyrusTalksSports NFL site.
 
-## Features
+## Pages and tools
 
-- NBA scoreboard with selectable date and game status
-- Searchable directory of active NBA teams
-- Direct links to current player stats, rosters, standings, and NBA.com player tools
-- Responsive dark dashboard layout
+- Stats Tracker: player leaders, season/team filters, player comparison, standings and CSV export
+- Commentary Box: matchup previews, game recaps, weekly briefs, predictions, sourced stat facts and saved drafts
+- Player Profiles: current season averages and recent game logs
+- My Favorites: locally saved players/teams and comparison tools
+- Team Platform: team profiles, rosters, standings and comparisons
+- Advanced Lab: efficiency, situational records, player trends and matchup estimates
+- Research Lab: player games, threshold/streak views, definitions, season comparison, saved research and exports
+- Calendar & Games: date-based schedule, box scores, play-by-play and standings projection
+- Prediction Accuracy: saved score predictions, completed results and miss tracking
+- NBA News & League Hub: headlines, transactions/injury links, scores and standings
+- Playbook Lab: NBA half-court actions, diagram, challenge and locally saved plays
+- NBA Rulebook: searchable, level-based explanations with links to the official rulebook
+- System Health: live source checks and deployment details
 
-Game and team data load from ESPN's public NBA feed (`site.api.espn.com`). This project is not affiliated with or endorsed by the NBA.
+The app uses ESPN public NBA feeds for live and season data. Personal saves use browser local storage. Recommendations use FormSubmit to deliver form messages to the site owner at the address the owner provided.
 
 ## GitHub Pages
 
-This is a static website. Enable GitHub Pages from the `main` branch and `/ (root)` in the repository Settings → Pages.
+The site is published from the main branch root.
+
